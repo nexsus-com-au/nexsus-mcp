@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "au.com.nexsus/nexsus",
+  "title": "Nexsus",
+  "description": "A governed store of records you read and change with NQL through five tools.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.nexsus.com.au",
+  "repository": {
+    "url": "https://github.com/nexsus-com-au/nexsus-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://www.nexsus.com.au/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://app.nexsus.com.au/mcp" }
+  ]
+}
